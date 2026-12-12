@@ -158,3 +158,7 @@ uv run --no-project python eval/run.py --agent codex
 
 The report includes task checks, letters, client versions, and transcripts.
 Rate limits and unfinished tasks are excluded from the filing results.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
